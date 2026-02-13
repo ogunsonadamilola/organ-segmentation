@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# Jupyter
+*.ipynb_checkpoints
+
+# Dataset folders
+dataset_2d/
+dataset_new/
+amos22/
+checkpoints_per_organ/
+diffusion_checkpoints/
+coarse_masks/
+chmodelkeep/
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Logs
+*.log
+*.csv
